@@ -8,7 +8,7 @@ Terraform is great! There are a few problems however
 
 But what about PowerShell DSC? DSC is PowerShell - everybody loves PowerShell, right? Except:
 
-* DSC is **not** PowerShell. DSC is a domain specific language that just so happens to be implemented in PowerShell *engine*. Unlike regular PowerShell however, DSC markup documents are evaluated at *parse* time, rather than *dynamically* at *runtime*. As a result, any funky tricks you try and do to reduce the amount of repetition you're doing defining duplicate resources isn't going to work
+* DSC is **not** PowerShell. DSC is a domain specific language that just so happens to be implemented in the PowerShell *engine*. Unlike regular PowerShell however, DSC markup documents are evaluated at *parse* time, rather than *dynamically* at *runtime*. As a result, any funky tricks you try and do to reduce the amount of repetition you're doing defining duplicate resources isn't going to work
 * Not to worry however, because the recommended way to do this is to actually define the desired configuration separately in a set of hashtables! Then you can easily execute the DSC resource for each element in the configuration. Well that's great, except the entries in this configuration tree are all given anonymous names. What is this random hashtable for, what does it represent? Who knows! The whole thing is just a big unreadable mess
     ```powershell
     # What do these Hashtables represent? Who knows. I sure hope your configuration doesn't get too complicated!
