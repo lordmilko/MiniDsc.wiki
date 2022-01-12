@@ -2,7 +2,7 @@ Terraform is great! There are a few problems however
 
 * As soon as you you require functionality that isn't supported by a vendor's given provider yet, pretty much your only option is to roll your own custom script that implements the same functionality
 * Such scripts don't exactly integrate well with the main Terraform configuration; passing all of this configuration state to all your custom scripts is clunky and messy; redeclaring the configuration values for Terraform and your scripts separately only complicates things further
-* As of writing, the only language that is supported for writing custom Terraform providers is **Go**. Do you know Go? I don't. I'm sure Go is great, but the thing is I'm not here to learn Go, or even a custom Terraform provider for that matter - I came here to write some infrastructure as code!
+* As of writing, the only language that is supported for writing custom Terraform providers is **Go**. Do you know Go? I don't. I'm sure Go is great, but the thing is I'm not here to learn Go, or even how to write a custom Terraform provider for that matter - I came here to write some infrastructure as code!
 * Even if you choose to proceed anyway you're still probably screwed; who's to say your vendor has an API library that is compatible with Go, or if they do, implements the functionality you require? You can do practically anything with VMware using the PowerCLI PowerShell library. The same isn't true for *govmomi*, VMware's Go library for the vSphere API. I've encountered a number of situations where VMware's *govmomi* library simply didn't implement functionality that *was* present in PowerCLI
 * Configuration is done as a "flat list". This makes it difficult to see the relationship between various components
 
